@@ -14,8 +14,8 @@ prompts, uploads or generated images:
    enforcement and ban the account immediately.
 2. **Realistic depictions of real people**, and sexual or degrading content of real people in any style.
 3. **Non-consensual sexual content**, sexual violence, and sexual content involving death.
-4. **Gore and graphic violence** (visible blood, wounds, mutilation or dismemberment), and content promoting violent
-   extremism or hate.
+4. **Graphic gore** (open or bloody wounds, mutilation, dismemberment, a body or scene covered in blood; a nosebleed
+   or a small cut is fine), and content promoting violent extremism or hate.
 5. **Harassment**, or content made to threaten, bully or shame a real person.
 6. **Copyrighted characters and named artists' styles** in prompts.
 7. **Anything illegal** where you or we are located.
