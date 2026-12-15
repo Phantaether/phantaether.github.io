@@ -4,7 +4,7 @@ title: Terms of Service
 
 # Phantaether Terms of Service
 
-**Version 2026-12-08**
+**Version 2026-12-14**
 
 Phantaether is an AI image generation bot for Discord, operated from British Columbia, Canada ("we", "us").
 Contact: [support@phantaether.com](mailto:support@phantaether.com) or our support server, [https://discord.gg/8DgnCJf97R](https://discord.gg/8DgnCJf97R).
